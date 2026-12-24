@@ -2,6 +2,8 @@
 
 AI student at King's, building tech that reads the body.
 
+[my portfolio is a DSi you can play with](https://anushaisawesome.vercel.app) · [LinkedIn](https://www.linkedin.com/in/anushaisawesome)
+
 <p align="center">
   <img src="sparkle-dust-left.svg" width="22%" height="150" alt=""><img src="attractor-loop.gif" width="140" alt="Glowing Thomas attractor, driven live by my forearm"><img src="sparkle-dust-right.svg" width="22%" height="150" alt="">
 </p>
@@ -18,13 +20,17 @@ AI student at King's, building tech that reads the body.
 
 `02` **[Wayfinder](https://github.com/anushaisawesome/wayfinder)** robot guide dog for sight loss, built solo
 
-`03` **[UniBots ball detection](https://github.com/anushaisawesome/unibots-yolo)** 97.1% mAP on our competition robot
+`03` **[DSi portfolio](https://github.com/anushaisawesome/dsi-portfolio)** my wine-red DSi XL in 3D
 
-`04` **[Wise LifeSwitch](https://github.com/akshyaprakkash05/Wise-LifeSwitch-IKU-Hack)** group bill splitting · IKU hack
+`04` **[Kitty of London](https://github.com/anushaisawesome/kitty-of-london)** pink London skin for Claude Code, with a cat who eats your finished tasks
 
-`05` **LinerNotes** saving moments in songs (in progress)
+`05` **[UniBots ball detection](https://github.com/anushaisawesome/unibots-yolo)** 97.1% mAP on our competition robot
 
-`06` **[Robin](https://github.com/anushaisawesome/robin-assistant)** · `07` **[Emotify](https://github.com/anushaisawesome/emotify-spotify-app)**
+`06` **[Wise LifeSwitch](https://github.com/akshyaprakkash05/Wise-LifeSwitch-IKU-Hack)** group bill splitting · IKU hack
+
+`07` **LinerNotes** saving moments in songs (in progress)
+
+`08` **[Robin](https://github.com/anushaisawesome/robin-assistant)** · `09` **[Emotify](https://github.com/anushaisawesome/emotify-spotify-app)**
 
 #### ⚙ stack
 
@@ -42,13 +48,10 @@ AI student at King's, building tech that reads the body.
 ![Stripe](https://img.shields.io/badge/Stripe-d8c8f0?style=flat-square&logo=stripe&logoColor=6b4a7a)
 ![TouchDesigner](https://img.shields.io/badge/TouchDesigner-c8f0dc?style=flat-square&logo=touchdesigner&logoColor=6b4a7a)
 ![MuJoCo](https://img.shields.io/badge/MuJoCo-cfe6ff?style=flat-square&logoColor=6b4a7a)
+![Three.js](https://img.shields.io/badge/Three.js-ffe0c8?style=flat-square&logo=threedotjs&logoColor=6b4a7a)
 
 #### ♡ outside of code
 
 I DJ with the KCL DJ Society and dance with KCL Hallyu. At robotics events I'm usually the one taking photos.
-
-#### ✉ say hi
-
-[LinkedIn](https://www.linkedin.com/in/anushaisawesome)
 
 <sub>thanks for stopping by ฅ^•ﻌ•^ฅ</sub>
